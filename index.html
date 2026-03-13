@@ -1,0 +1,148 @@
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LingoDaily | Your Language Learning Widget</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Outfit', sans-serif; scroll-behavior: smooth; }
+        .glow-teal { box-shadow: 0 0 40px rgba(45, 212, 191, 0.15); }
+        .premium-card { border: 1px solid rgba(45, 212, 191, 0.3); background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%); }
+    </style>
+</head>
+<body class="bg-[#0F172A] text-slate-200 antialiased">
+
+    <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#0F172A]/80 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="text-2xl font-800 tracking-tight text-white">
+                Lingo<span class="text-[#2DD4BF]">Daily</span>
+            </div>
+            <div class="hidden md:flex space-x-8 items-center font-medium">
+                <a href="#how-it-works" class="hover:text-[#2DD4BF] transition">How it Works</a>
+                <a href="#premium" class="hover:text-[#2DD4BF] transition">Premium</a>
+                <a href="REPLACE_WITH_PRIVACY_POLICY_URL" target="_blank" class="bg-slate-800 px-4 py-2 rounded-full text-sm hover:bg-slate-700 transition">Privacy Policy</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative overflow-hidden pt-16 pb-24 lg:pt-32 lg:pb-40">
+        <div class="absolute top-20 right-[-10%] w-96 h-96 bg-[#2DD4BF] opacity-10 blur-[120px]"></div>
+        <div class="absolute bottom-10 left-[-5%] w-96 h-96 bg-purple-600 opacity-10 blur-[120px]"></div>
+
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="text-center lg:text-left space-y-8">
+                <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-slate-700 bg-slate-800/50 text-sm font-medium text-[#2DD4BF]">
+                    ✨ 2026's Best New Educational Widget
+                </div>
+                <h1 class="text-5xl lg:text-7xl font-800 text-white leading-tight">
+                    Master the World, <br/>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#2DD4BF] to-emerald-400">One Word</span> at a Time.
+                </h1>
+                <p class="text-xl text-slate-400 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+                    Turn your home screen into a global classroom. Get one randomized vocabulary word and translation delivered to your widget daily.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                    <a href="#" class="bg-white text-black font-bold py-4 px-10 rounded-2xl hover:scale-105 transition transform duration-200 flex items-center justify-center">
+                        Download for iOS
+                    </a>
+                    <a href="#" class="bg-slate-800 border border-slate-700 text-white font-bold py-4 px-10 rounded-2xl hover:bg-slate-700 transition flex items-center justify-center">
+                        Google Play
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex justify-center relative">
+                <div class="glow-teal w-72 h-72 bg-[#1E293B] border border-slate-700 rounded-[3rem] p-10 flex flex-col justify-between transition-all duration-700 hover:rotate-2">
+                    <div class="flex justify-between items-start">
+                        <span class="text-slate-500 text-xs font-bold uppercase tracking-widest">Today's Word</span>
+                        <span class="text-3xl">🇪🇸</span>
+                    </div>
+                    <div>
+                        <h2 class="text-5xl font-bold text-white italic">Amanecer</h2>
+                        <p class="text-slate-400 text-xl mt-2">To wake up at dawn</p>
+                    </div>
+                    <div class="h-2 w-full bg-slate-800 rounded-full">
+                        <div class="h-full bg-[#2DD4BF] w-1/2 rounded-full"></div>
+                    </div>
+                </div>
+                <div class="absolute -bottom-6 -right-4 md:right-10 bg-slate-800/90 border border-slate-600 backdrop-blur px-6 py-4 rounded-2xl shadow-2xl">
+                    <p class="text-[#2DD4BF] text-xs font-bold uppercase">Pronunciation</p>
+                    <p class="text-white italic">/a.ma.ne.'θer/</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="py-24 bg-[#0B1222]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-sm font-bold text-[#2DD4BF] uppercase tracking-[0.3em] mb-4">The Experience</h2>
+                <p class="text-4xl font-800 text-white">How LingoDaily Works</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-12 text-center">
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-[#2DD4BF]/10 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-6">📱</div>
+                    <h3 class="text-xl font-bold text-white">1. Glance</h3>
+                    <p class="text-slate-400">See a new word from a random language on your home screen widget. No app opening required.</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-[#2DD4BF]/10 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-6">👆</div>
+                    <h3 class="text-xl font-bold text-white">2. Tap</h3>
+                    <p class="text-slate-400">Want to know more? Tap the widget to launch the full app and dive into the details.</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-[#2DD4BF]/10 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-6">🎧</div>
+                    <h3 class="text-xl font-bold text-white">3. Learn</h3>
+                    <p class="text-slate-400">Listen to audio pronunciations and see example sentences to lock the word into your memory.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="premium" class="py-24 max-w-5xl mx-auto px-6">
+        <div class="premium-card p-12 rounded-[3rem] text-center space-y-8 relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-8 opacity-20 text-6xl font-bold">PRO</div>
+            <h2 class="text-3xl font-800 text-white">Unlock LingoDaily Premium</h2>
+            <p class="text-slate-400 text-lg max-w-2xl mx-auto">
+                Go beyond random. For just **$4.99/mo**, curate your experience and focus on the languages that matter most to you.
+            </p>
+            <ul class="grid md:grid-cols-2 gap-4 text-left max-w-lg mx-auto font-medium">
+                <li class="flex items-center space-x-3 text-slate-300">
+                    <span class="text-[#2DD4BF]">✓</span> <span>Select Preferred Languages</span>
+                </li>
+                <li class="flex items-center space-x-3 text-slate-300">
+                    <span class="text-[#2DD4BF]">✓</span> <span>Unlimited Daily Words</span>
+                </li>
+                <li class="flex items-center space-x-3 text-slate-300">
+                    <span class="text-[#2DD4BF]">✓</span> <span>Save Favorites to Library</span>
+                </li>
+                <li class="flex items-center space-x-3 text-slate-300">
+                    <span class="text-[#2DD4BF]">✓</span> <span>Ad-Free Experience</span>
+                </li>
+            </ul>
+            <div class="pt-6 font-bold text-2xl text-white">
+                $4.99 <span class="text-sm font-normal text-slate-500">/ monthly</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 border-t border-slate-800 text-center">
+        <div class="max-w-7xl mx-auto px-6 space-y-6">
+            <div class="text-xl font-800 text-white">LingoDaily</div>
+            <div class="flex justify-center space-x-6 text-sm text-slate-500">
+                <a href="REPLACE_WITH_PRIVACY_POLICY_URL" target="_blank" class="hover:text-[#2DD4BF]">Privacy Policy</a>
+                <a href="#" class="hover:text-[#2DD4BF]">Terms of Service</a>
+                <a href="mailto:support@lingodaily.app" class="hover:text-[#2DD4BF]">Support</a>
+            </div>
+            <p class="text-xs text-slate-600">© 2026 LingoDaily. App Store and Google Play are trademarks of their respective owners.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+```
